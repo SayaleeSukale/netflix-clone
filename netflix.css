@@ -1,0 +1,302 @@
+*{
+    margin: 0;padding: 0;
+    scrollbar-width: none;
+    color: white;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubun;
+}
+
+.heads {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.bg-img img{
+    object-fit: cover;
+        height: 100vh;
+        width: 100vw;
+        object-position: 50% 50%;
+        position: relative;
+        z-index: -1;
+    }
+
+.bg-layout{
+    position: absolute;
+    top: 0;
+    background:repeating-linear-gradient( black,  #2e1920 10%,rgb(0, 0, 0) 20%) ;
+    /* height: 100%; */
+    width: 100vw;
+    opacity: 0.98;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+.container{
+width: 95vw;
+margin: auto;
+/* background-color: white; */
+}
+
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.navbar {
+    background: purple,linear-gradient(180deg, rgba(0, 0, 0, 0.8000) 0.000%, rgba(0, 0, 0, 0.7889) 8.333%, rgba(0, 0, 0, 0.7556) 16.67%, rgba(0, 0, 0, 0.7000) 25.00%, rgba(0, 0, 0, 0.6222) 33.33%, rgba(0, 0, 0, 0.5222) 41.67%, rgba(0, 0, 0, 0.4000) 50.00%, rgba(0, 0, 0, 0.2778) 58.33%, rgba(0, 0, 0, 0.1778) 66.67%, rgba(0, 0, 0, 0.1000) 75.00%, rgba(0, 0, 0, 0.04444) 83.33%, rgba(0, 0, 0, 0.01111) 91.67%, rgba(0, 0, 0, 0.000) 100.0%);
+    margin: 16px auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img{
+    width: 150px;
+    height: 75px;
+}
+
+.btn {
+    border: 2px solid white;
+    border-radius: 40px;
+    font-size: 15px;
+    padding: 5px 10px;
+    margin: 0 8px;
+    font-weight: 500;
+}
+
+
+.english {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.8000) 0.000%, rgba(0, 0, 0, 0.7889) 8.333%, rgba(0, 0, 0, 0.7556) 16.67%, rgba(0, 0, 0, 0.7000) 25.00%, rgba(0, 0, 0, 0.6222) 33.33%, rgba(0, 0, 0, 0.5222) 41.67%, rgba(0, 0, 0, 0.4000) 50.00%, rgba(0, 0, 0, 0.2778) 58.33%, rgba(0, 0, 0, 0.1778) 66.67%, rgba(0, 0, 0, 0.1000) 75.00%, rgba(0, 0, 0, 0.04444) 83.33%, rgba(0, 0, 0, 0.01111) 91.67%, rgba(0, 0, 0, 0.000) 100.0%);
+    color: white;
+}
+
+.SignIn{
+    color: black;
+}
+
+.linear-gradient{
+    background: repeating-linear-gradient( black,  #2e1920 20%,rgb(0, 0, 0) 40%);
+    top: 0;
+    position: relative;
+    height: 60vh;
+    width: 100%;
+    background-position: center center;
+    /* box-shadow: inset 20px 20px 30px 60px black; */
+    border-top: 2px solid white;
+    border-right: 1px solid white;
+    border-left: 2px solid white;
+    border-radius: 16px 16px 16px 16px;
+    /* z-index: 3; */
+}
+
+.white-box{
+    position: absolute;
+    top: 0;
+    background-image: url("assets/bg.jpg");
+    background-position: top left;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 60vh;
+    width: 100%;
+    border-top: 2px solid white;
+    border-right: 1px solid white;
+    border-left: 2px solid white;
+    border-radius: 16px 16px 16px 16px;
+    
+}
+
+.radial-gradient{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(50% 4%  at bottom,#2e1920 100%,transparent);
+    /* box-shadow: 1px 1px 20px 10px black; */
+    border-radius: 16px 16px 16px 16px;
+
+    
+}
+
+.inset-shadow{
+    width: 100%;
+    height: 96%;
+    position: absolute;
+    /* background: radial-gradient(50% 20% at bottom, black , #2e1920 5%, #2e1920 10%,transparent 18%); */
+    box-shadow: 1px 1px 100px 10px black;
+    /* opacity: 0.9; */    
+}
+
+.text {
+    height: 95%;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    font-size: 20px;
+    gap: 5px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubun;
+}
+
+.email {
+    display: flex;
+    flex-direction: column;
+    margin: 16px;
+    font-size: 17px;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.email input {
+    padding: 12px;
+    width: 300px;
+}
+
+.email button {
+    background-color: red;
+    padding: 5px 20px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+}
+
+.trending {
+    display: flex;
+    margin: 20px;
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.grid {
+    display: flex;
+    width: 100%;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    
+}
+
+.trending-img {
+    width: 128px;
+    border-radius: 16px;
+    margin: 16px;
+    object-fit: contain;
+    max-height: 256px;
+}
+
+
+.join {
+    display: flex;
+    border: 2px solid grey;
+    background-color: black;
+    font-weight: 700;
+    height: 100px;
+    margin: 6px 0;
+    border-radius: 16px;
+    align-items: center;
+    padding: 0 16px;
+}
+
+.faq {
+    display: flex;
+    border: 2px solid grey;
+    background-color: black;
+    font-weight: 500;
+    height: 50px;
+    margin: 6px 0;
+    border-radius: 16px;
+    align-items: center;
+    padding: 0 16px;
+    justify-content: space-between;
+}
+
+.english:active{
+    transition-property: background-color;
+    transition-duration: 1s;
+    transition-delay: 0.2s;
+    transition-timing-function: ease-in;
+    background-color: gainsboro;
+}
+
+.last{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.last button {
+    background-color: red;
+    padding: 5px 20px;
+    border: none;
+    color: white;
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+@media  (max-width:960px) {
+
+    .col-flex{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .text{
+        width: 100%;
+        font-size: 16px;
+    }
+
+
+
+    .heads{
+        font-size: 26px;
+        font-weight: 500;
+    }
+
+    .last button{
+        position: sticky;
+    }
+
+    .logo{
+        background-image: url(assets/nficon2023.ico);
+        height: 35px;
+        width: 35px;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+
+    .logo img{
+        height: 0;width: 0;
+    }
+
+    
+
+    .bg-img img{
+        }
+    
+    .bg-layout{
+    }
+
+    }
+
